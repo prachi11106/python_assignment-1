@@ -1,0 +1,12 @@
+----------------------------------------
+        STUDENT PROFILE SYSTEM          
+----------------------------------------
+Name:            prachi kaushik
+Roll No:         2501060068
+Course:          BCA (AI & DS)
+University:      KR Manglam University
+City:            Faridabad
+Age:             19.0
+Hobby:           sleeping
+----------------------------------------
+Welcome to Python Programming !
